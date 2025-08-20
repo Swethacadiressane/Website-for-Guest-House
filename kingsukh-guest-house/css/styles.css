@@ -1,0 +1,94 @@
+
+:root{
+  --brand:#3399ff;
+  --brand-dark:#003366;
+  --bg:#e6f3ff;
+  --ink:#1a2a33;
+}
+*{font-family:"Poppins",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+body{background:var(--bg); color:var(--ink)}
+.navbar .nav-link{font-weight:500}
+.navbar .nav-link.active{color:var(--brand-dark)}
+.hero{
+  min-height:100vh;
+  background: radial-gradient(1800px 600px at 50% -200px, #cfe9ff 0%, rgba(255,255,255,0) 70%);
+  display:flex;
+  align-items:center;
+  background: url('https://cf.bstatic.com/xdata/images/hotel/max1024x768/584966359.jpg?k=260825687035b218b76035a0fc13e636987a539458f5d0bb5370f41f101a7ef7&o=&hp=1') center/cover no-repeat;
+   
+}
+
+.section{padding:72px 0}
+.bg-soft{background:#f3f8ff}
+.stat-card{border:0; background:#fff; border-radius:1rem; box-shadow:0 6px 20px rgba(0,0,0,.06)}
+.feature{background:#fff}
+.card.no-image{background:#fff}
+.rounded-4{border-radius:1rem!important}
+.rounded-pill{border-radius:2rem!important}
+
+.tile{
+  background:#fff;
+  border:1px dashed #bcdcff;
+  border-radius:1rem;
+  padding:28px 16px;
+  text-align:center;
+  font-weight:500;
+  color:var(--brand-dark);
+  box-shadow:0 6px 20px rgba(0,0,0,.04);
+}
+#gallery .tile {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+#gallery img {
+  transition: transform 0.3s ease;
+  width: 220px;
+  height:190px;
+  object-fit: cover;
+}
+
+#gallery .tile:hover img {
+  transform: scale(1.1);
+}
+
+#gallery .caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Contact/Booking form mimic from screenshot but blue */
+.contact-card{
+  background:linear-gradient(180deg,#b3d9ff,#66b3ff);
+  color:#083a6b;
+  box-shadow:0 24px 60px rgba(0,0,0,.08);
+  border:0;
+}
+.contact-card .social{
+  width:40px; height:40px; display:inline-flex; align-items:center; justify-content:center;
+  background:rgba(255,255,255,.4); border-radius:50%; color:#083a6b; text-decoration:none;
+}
+.contact-panel{background:#ffffff}
+.form-control.underline, .form-select.underline{
+  border:0; border-bottom:2px solid #cde3ff; border-radius:0; background:transparent;
+}
+.form-control.underline:focus, .form-select.underline:focus{
+  box-shadow:none; border-bottom-color:var(--brand);
+}
+.btn-primary{--bs-btn-bg:var(--brand); --bs-btn-border-color:var(--brand);
+  --bs-btn-hover-bg:#1f86f5; --bs-btn-hover-border-color:#1f86f5}
+.btn-outline-primary{--bs-btn-color:var(--brand-dark); --bs-btn-border-color:var(--brand);
+  --bs-btn-hover-bg:var(--brand); --bs-btn-hover-border-color:var(--brand); --bs-btn-hover-color:#fff}
+.text-primary{color:var(--brand-dark)!important}
+
+#toTop{
+  position:fixed; bottom:20px; right:20px; width:44px; height:44px; display:none;
+}
